@@ -1,0 +1,64 @@
+/* #root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+} */
+
+.text-align-left{
+  text-align: left;
+}
+
+button.text-gray-500.hover\:text-black.absolute.top-3.right-3.z-50.close-btn {
+    position: absolute;
+    left: 9px;
+    right: unset;
+    top: 9px;
+    height: 30px;
+    width: 30px;
+    background-color: grey;
+    border-radius: 50%;
+}
+
+svg.lucide.lucide-x {
+    stroke: white;
+    position: absolute;
+    top: 5px;
+    left: 5px;
+}
